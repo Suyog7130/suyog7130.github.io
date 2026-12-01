@@ -379,6 +379,14 @@ alias git-full="gloglog"
 ```
 
 
+## Alias for `fzf`
+
+lThe `fzf` command is a modern alternative to the tradional `find` command, so it is a good idea to include an alias for this command:
+
+
+``` alias search="fzf" ```
+
+
 ### Reference: 
 
 [configure_terminal\_for\_data\_science\_with\_oh\_my\_zsh/](https://engineeringfordatascience.com/posts/configure_terminal_for_data_science_with_oh_my_zsh/)
